@@ -1,8 +1,8 @@
 {{ define "main" }}
-  {{ $root := index site.Data site.Language.Lang }}
-  {{ if not $root }}{{ $root = index site.Data "en" }}{{ end }}
+  {{ $root := index hugo.Data site.Language.Lang }}
+  {{ if not $root }}{{ $root = index hugo.Data "en" }}{{ end }}
   {{ with $root.home.hero }}{{ if .enable }}{{ partial "blocks/home/hero" . }}{{ end }}{{ end }}
-  <main class="gaia-landing prose mx-auto px-4">
+  <main class="landing prose mx-auto px-4">
     {{ .Content }}
   </main>
 {{ end }}

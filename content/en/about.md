@@ -1,24 +1,18 @@
 ---
 title: "About"
-description: "Meet Gaia GIS, the self-hosted web GIS from Greenmice Technologies for turning geographic data into maps, analysis, and published work."
+description: "AriaDB is the AIXM 5.1 aeronautical information database published by Greenmice Technologies."
 translationKey: about
 contentStatus: "canonical-en"
 ---
 
-## Geographic work should be easier to explain and deliver
+## Aeronautical information, kept as data
 
-Gaia GIS is a self-hosted web GIS for data analysts and teams who need to turn geographic data into something others can use: a clear map, an analytical document, a public page, or a set of printed sheets.
+AriaDB is the system of record Greenmice Technologies builds for ANSPs and national AIS providers. It stores the AIXM 5.1 baseline those organisations publish: the features, the time each feature is valid, and the geometry and relationships that go with them.
 
-A geographic project rarely ends with a map on screen. The data needs context, the findings need an explanation, and the result needs a form that fits its audience. Gaia brings those steps together in a browser workspace, from importing and editing layers to writing a notebook and preparing layouts for export.
-
-## Your infrastructure, your working environment
-
-Install Gaia on your own computer or servers, then use it through a browser. Your organization operates the installation and manages its users, workspaces, and stored files. There is no hosted Gaia service to sign up for.
-
-Standard import and export formats help you use Gaia alongside your existing tools. Application branding can be adapted to the organization running it.
+ICAO Annex 15 and PANS-AIM ask for digital data sets. AriaDB is built for that work. Maintenance tools, map services, and digital NOTAM read and write the same database, so the baseline an operator consults is the baseline a publication is drawn from.
 
 ## Published by Greenmice Technologies
 
-Greenmice Technologies S.r.l., based in Rome, Italy, publishes Gaia GIS and this website.
+Greenmice Technologies S.r.l., in Rome, publishes AriaDB and this website.
 
-[Explore the product](/en/product/) · [Request access](/en/install/) · [Tell us about your project](/en/contact/)
+[Explore the product]({{< relref "/product" >}}) · [Contact us]({{< relref "/contact" >}})

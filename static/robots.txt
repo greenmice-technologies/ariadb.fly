@@ -14,4 +14,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://gaiagis.org/sitemap.xml
+Sitemap: https://ariadb.fly/sitemap.xml

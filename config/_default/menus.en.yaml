@@ -2,15 +2,9 @@ main:
   - name: Product
     pageRef: /product
     weight: 10
-  - name: Use Cases
-    pageRef: /use-cases
-    weight: 20
-  - name: Docs
-    pageRef: /manuals
-    weight: 30
 buttons:
-  - name: Request access
-    pageRef: /install
+  - name: Contact
+    pageRef: /contact
     weight: 10
 footer:
   - name: Home
@@ -19,17 +13,14 @@ footer:
   - name: Product
     pageRef: /product
     weight: 20
-  - name: Use Cases
-    pageRef: /use-cases
-    weight: 25
-  - name: Docs
-    pageRef: /manuals
+  - name: Data model
+    pageRef: /product/data-model
     weight: 30
-  - name: Releases
-    pageRef: /releases
+  - name: Interfaces
+    pageRef: /product/interfaces
     weight: 40
-  - name: Request access
-    pageRef: /install
+  - name: Deployment
+    pageRef: /product/deployment
     weight: 50
   - name: About
     pageRef: /about

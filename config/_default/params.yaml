@@ -1,5 +1,5 @@
-title: "Gaia GIS"
-description: "Turn geographic data into maps, analytical notebooks, and print-ready deliverables with Gaia GIS, the self-hosted web GIS."
+title: "AriaDB"
+description: "AriaDB is the AIXM 5.1 aeronautical information database: one baseline, with each feature valid at a known instant."
 logo: "images/brands/svg/logo-brand.svg"
 logo_dark: "images/brands/svg/logo-white.svg"
 colors:
@@ -12,10 +12,10 @@ favicons:
   backgroundColor: "#FFFFFF"
   faviconColor: "#0B5D8E"
 images:
-  - "gaia-gis-og.png"
+  - "ariadb-og.png"
 
 contact:
-  - "info@gaiagis.org"
+  - "info@greenmice.it"
 
 social:
   github: "https://github.com/greenmice-technologies"

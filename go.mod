@@ -1,4 +1,4 @@
-module github.com/greenmice-technologies/gaiagis.org
+module github.com/greenmice-technologies/ariadb.fly
 
 go 1.24.0
 

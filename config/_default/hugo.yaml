@@ -1,5 +1,5 @@
-baseURL: "https://gaiagis.org/"
-title: "Gaia GIS"
+baseURL: "https://ariadb.fly/"
+title: "AriaDB"
 summaryLength: 35
 
 markup:
@@ -29,4 +29,4 @@ languages:
     weight: 1
     contentDir: content/en
     params:
-      description: "Turn geographic data into maps, analytical notebooks, and print-ready deliverables with Gaia GIS, the self-hosted web GIS."
+      description: "AriaDB is the AIXM 5.1 aeronautical information database: one baseline, with each feature valid at a known instant."

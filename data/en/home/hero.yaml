@@ -1,7 +1,9 @@
 enable: true
-title: 'One workspace from raw data to a **finished map.**'
-text: 'Analyse with SQL, design the map, publish the page or print the sheet. Gaia GIS is a self-hosted web GIS for data analysts and teams, used from your browser.'
+title: 'Aeronautical data, valid at **one instant.**'
+text: 'AriaDB is the system of record for AIXM 5.1. Features, their relationships, and the time each one is valid live in one database. Maps and operational tools read that same baseline.'
 buttons:
-  - label: 'See an example'
-    link: '/en/use-cases/population-notebook/'
-image: 'images/gaia-gis.png'
+  - label: 'Explore the product'
+    link: '/product/'
+  - label: 'Contact us'
+    link: '/contact/'
+image: 'images/brands/svg/logo-brand.svg'

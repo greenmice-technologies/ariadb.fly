@@ -1,24 +1,22 @@
 ---
 title: "Terms of Service"
-description: "Terms for using the Gaia GIS website and for running a self-hosted installation."
+description: "Terms for using the AriaDB website. The software is licensed under a separate agreement."
 translationKey: terms
 contentStatus: "canonical-en"
 ---
 
-These terms cover gaiagis.org and the Gaia GIS software published from it. Greenmice Technologies S.r.l. publishes both.
+These terms cover this website. Greenmice Technologies S.r.l. publishes it. The AriaDB software is provided under a separate licence agreed with the customer. These terms do not replace that licence.
 
 ## The website
 
-You may read these pages. They describe the product as it is. The application packages are not available for public download; see [how to request access](/en/install/).
+You may read these pages. They describe the product as it is offered. The application packages are not available for public download. To discuss a deployment, [contact us]({{< relref "/contact" >}}).
 
 ## The software
 
-Gaia runs on a computer or servers you control. You are responsible for that installation: the accounts on it, the data people put in it, the backups, and the address it is reached from.
-
-A new installation links its sign-in page and footer to the pages on this website. An administrator can replace those addresses in **Settings**. If you keep the defaults, these terms are what those links open. They do not replace the rules you set for the people who use your installation.
+A deployment runs on infrastructure the customer controls, or on infrastructure Greenmice Technologies operates for the customer. The operator of that deployment is responsible for the accounts on it, the aeronautical data stored in it, the backups, and the address it is reached from.
 
 ## Contact
 
-Questions about these terms: [info@gaiagis.org](mailto:info@gaiagis.org).
+Questions about these terms: [info@greenmice.it](mailto:info@greenmice.it).
 
 Greenmice Technologies S.r.l., Piazzale delle Provincie 8, 00162 Rome, Italy. VAT ID 14580451004.

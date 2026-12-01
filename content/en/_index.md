@@ -1,6 +1,6 @@
 ---
 title: Home
-description: Analyse geographic data with SQL, design the map, and publish or print the result from one workspace with Gaia GIS, the self-hosted web GIS.
+description: AriaDB stores AIXM 5.1 aeronautical data as a system of record, with each feature valid at a known instant.
 translationKey: home
 contentStatus: canonical-en
 build:
@@ -9,60 +9,54 @@ build:
 
 <section class="chapter">
 
-<p class="kicker">Map</p>
+<p class="kicker">Baseline</p>
 
-## Make the pattern visible
+## The features that are in force, in one place
 
-Import your files, edit features and attributes, then group values into classes and choose colors, symbols, and labels.
+Aerodromes, airspace, navaids, routes, and the rest of the AIXM 5.1 catalogue live in one PostgreSQL database, with PostGIS geometry and the relationships the model defines. A change is recorded as a new time slice, so the baseline can be read at the instant that matters.
 
-<img class="screenshot" src="/images/home/style.webp" alt="A Gaia GIS map of Europe styled in classes, with the list of value ranges beside it" width="1400" height="939" loading="lazy" decoding="async">
-
-[Explore layers and styling](/en/product/layers/)
+[Read the data model]({{< relref "/product/data-model" >}})
 
 </section>
 
 <section class="chapter">
 
-<p class="kicker">Analysis</p>
+<p class="kicker">Interfaces</p>
 
-## Keep the query next to the answer
+## The same baseline, for every client
 
-Query your layers with SQL and place the results, as tables, maps, or charts, in a notebook that explains them. Publish it as a page, or export it as HTML or PDF.
+Maintenance applications use the REST API. A three-dimensional view reads CZML. Map clients query the features through WFS, filtered by validity time. Each of these is a view of the same records.
 
-<img class="screenshot" src="/images/use-cases/natural-earth-query.webp" alt="A Gaia GIS notebook with a population query and its result table beside a world map" width="1440" height="900" loading="lazy" decoding="async">
-
-[Explore notebooks](/en/product/notebook/)
+[See the interfaces]({{< relref "/product/interfaces" >}})
 
 </section>
 
 <section class="chapter">
 
-<p class="kicker">Print</p>
+<p class="kicker">Deployment</p>
 
-## Deliver a sheet, not a screenshot
+## On your infrastructure, or operated for you
 
-Lay out the map with legends and scale bars, then export a PDF or a GeoPDF.
+AriaDB runs where the aeronautical data has to stay: on systems the organisation controls, or as a service operated for that organisation. Accounts, roles, and stored features belong to that deployment.
 
-<img class="screenshot" src="/images/use-cases/northhaven-chart.webp" alt="A map sheet exported from Gaia GIS, with a map frame, scale bar, and symbols on fictional geography" width="1357" height="961" loading="lazy" decoding="async">
-
-[Explore print layouts](/en/product/print/)
+[How a deployment works]({{< relref "/product/deployment" >}})
 
 </section>
 
 <section class="why">
 
-## Why Gaia GIS
+## Why AriaDB
 
 <ul>
-<li><strong>One project, in one place.</strong> Layers, queries, notebooks, and print layouts stay together in a workspace.</li>
-<li><strong>On your infrastructure.</strong> You run the installation and manage its users and stored data.</li>
-<li><strong>Standard formats.</strong> Import GeoPackage, Shapefile, GeoJSON, or GeoTIFF, and take your data out as GeoPackage.</li>
+<li><strong>AIXM 5.1 is the schema.</strong> Import, storage, and the API use the same feature model.</li>
+<li><strong>Time is part of the data.</strong> Each feature carries the interval in which its properties are valid.</li>
+<li><strong>One baseline for the operation.</strong> Data maintenance, maps, and digital NOTAM refer to the same features.</li>
 </ul>
 
 </section>
 
-## Run it for your team {#get-started}
+## Talk to us {#contact}
 
-Gaia GIS runs on your infrastructure. Access to the application packages is given on request.
+AriaDB is licensed to ANSPs and national AIS providers. Tell us the region you publish for and how you want to run the database.
 
-**[Request access](/en/install/)** · [Contact us](/en/contact/)
+**[Contact us]({{< relref "/contact" >}})** · [Product overview]({{< relref "/product" >}})

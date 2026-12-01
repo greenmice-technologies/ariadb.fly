@@ -1,50 +1,38 @@
 ---
 title: "FAQ"
-description: "Answers about Gaia GIS: self-hosting, supported data, SQL notebooks, workspace privacy, sharing, exports, and how to request access."
+description: "What AriaDB stores, who it is for, and how a deployment is delivered."
 translationKey: faq
 contentStatus: "canonical-en"
 ---
 
-### What can I use Gaia GIS for?
+### What is AriaDB?
 
-Use Gaia GIS to prepare geographic data, build and style maps, explain findings in a notebook, and produce pages or files for others to use. It is designed around the path from source data to a map, an analytical document, or a printed sheet. [Explore the product](/en/product/).
+AriaDB is a database for aeronautical information. It stores an AIXM 5.1 baseline: features, time slices, geometry, and the relationships between features. Applications for data maintenance, maps, and digital NOTAM use that baseline. [Product overview]({{< relref "/product" >}}).
 
-### Do I need to install software on every user's computer?
+### Who is it for?
 
-Gaia is installed on a computer or server; users then access that installation through a browser. The application packages are given [on request](/en/install/).
+ANSPs and national AIS providers, and the suppliers who integrate with the data those organisations publish.
 
-### Is there a hosted version?
+### How does time work?
 
-No. Gaia is self-hosted. You or your organization operate the installation and manage the infrastructure, access, and stored data.
+Each change is a time slice with a valid interval. A query names an instant and receives the slices in force then. An AIRAC amendment is a group of slices that share an effective date. Earlier slices stay in the database. [Data model]({{< relref "/product/data-model" >}}).
 
-### Can I use existing geographic data?
+### Can an existing AIXM 5.1 dataset be loaded?
 
-Yes. Import formats such as GeoPackage, Shapefile, GeoJSON, KML, GPX, and GeoTIFF. CSV and Excel tables with latitude and longitude columns can become point layers. You can also consume external WMS and WFS services; Gaia does not publish those services itself.
+Yes. An import writes the file into the same schema the API uses, as features and time slices.
 
-### Do I need SQL to use Gaia?
+### How do maps stay aligned with the database?
 
-You can import data, edit and style maps, write notebook text, and prepare print layouts through the interface. SQL is used for notebook query blocks when you want to explore data and show the results as tables, maps, or charts.
+Map layers are published from the same PostGIS database. A WFS query can filter on validity time, so the map shows the slices the API would return for that instant. [Interfaces]({{< relref "/product/interfaces" >}}).
 
-### Can I keep a project private?
+### Where does a deployment run?
 
-Yes. A private workspace is accessible within its organization according to membership roles, with administrative access retained by instance administrators. It is not a personal workspace visible only to its creator. Public visibility alone does not publish a draft: a workspace must also be Published to be available publicly.
+On infrastructure the customer controls, or as a service operated by Greenmice Technologies. Accounts and stored data belong to that deployment. [Deployment]({{< relref "/product/deployment" >}}).
 
-### Can someone review my work before I publish it?
+### Is there a public download?
 
-Yes. You can create a preview link for a draft. Anyone with that link can access the preview, so share it only with the intended reviewers. Named revisions let you save milestones and restore an earlier version.
+No. The packages are licensed. Write to [info@greenmice.it](mailto:info@greenmice.it) to discuss a deployment.
 
-### What can I deliver to someone who does not use the editor?
+### Where is the documentation for operators?
 
-Publish a public workspace page, export a notebook as HTML or PDF, or create a map sheet as PDF or GeoPDF. You can also export the map as GeoTIFF and the workspace data as GeoPackage. [Compare sharing and export options](/en/product/workspaces/).
-
-### Who manages the data in an installation?
-
-The person or organization operating it manages its accounts, workspaces, and stored files. Connections to external map or identity services depend on the configuration and services you choose. Administrators can point the application's legal and support links to their own pages in Settings.
-
-### Is self-hosted the same as open source?
-
-No. Gaia GIS is distributed for self-hosted installation; the application source code is not public. Access to the application packages is given [on request](/en/install/).
-
-### Where can I find help?
-
-Follow the [tutorials](/en/tutorials/) for a first workflow, consult the [guides](/en/manuals/) for individual tools, or [contact us](/en/contact/) about your use case or installation.
+Operator guides will be published as the maintenance and NOTAM applications settle. This site describes the database and the way it is delivered. Questions about a specific deployment go to [info@greenmice.it](mailto:info@greenmice.it).

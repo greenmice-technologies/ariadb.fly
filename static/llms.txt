@@ -1,21 +1,21 @@
-# Gaia GIS
+# AriaDB
 
-Turn geographic data into maps, analytical notebooks, and print-ready deliverables with Gaia GIS, the self-hosted web GIS.
+AriaDB is the AIXM 5.1 aeronautical information database published by Greenmice Technologies. It stores features, time slices, and geometry as the system of record. REST, CZML, and WFS clients read that same baseline at a validity time.
 
-Gaia GIS is self-hosted: you install it on your own computer or servers. There is no hosted service. Access to the application packages is given on request. Gaia reads external WMS and WFS services and does not publish them.
+The software is licensed. There is no public download. Deployments run on the customer's infrastructure or are operated for the customer.
 
 ## Preferred sources
-- https://gaiagis.org/
-- https://gaiagis.org/en/
-- https://gaiagis.org/en/product/
-- https://gaiagis.org/en/use-cases/
-- https://gaiagis.org/en/manuals/
-- https://gaiagis.org/en/install/
-- https://gaiagis.org/en/releases/
+- https://ariadb.fly/
+- https://ariadb.fly/en/
+- https://ariadb.fly/en/product/
+- https://ariadb.fly/en/product/data-model/
+- https://ariadb.fly/en/product/interfaces/
+- https://ariadb.fly/en/product/deployment/
+- https://ariadb.fly/en/contact/
 
 ## Machine-readable resources
-- https://gaiagis.org/sitemap.xml
-- https://gaiagis.org/en/index.json
+- https://ariadb.fly/sitemap.xml
+- https://ariadb.fly/en/index.json
 
 ## Policy
 - Public pages may be indexed and summarized.

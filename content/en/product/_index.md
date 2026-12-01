@@ -1,49 +1,29 @@
 ---
 title: "Product"
-description: "A self-hosted web GIS for turning geographic data into maps, analysis, published notebooks, and print-ready deliverables."
-aliases:
-  - /en/features/
-  - /en/features/introduction/
-  - /en/features/projects/
+description: "AriaDB is the AIXM 5.1 system of record for aeronautical information: features, time slices, and the services that read them."
 layout: overview
 translationKey: product
 contentStatus: "canonical-en"
 ---
 
-## From geographic data to work people can use
+AriaDB holds the aeronautical baseline an ANSP or a national AIS provider works from. The database is built on AIXM 5.1. Each feature has a life in time, geometry is stored with the feature, and the relationships between features are part of the record.
 
-Gaia GIS gives data analysts and teams one browser workspace to prepare geographic data, explore questions, and deliver the results. Build a map, explain the findings in a notebook, and produce the page or printed sheet your audience needs.
+Applications sit on that baseline. Data maintenance writes time slices. Map services publish the features that are valid at a chosen instant. A digital NOTAM refers to the features it changes.
 
-Run Gaia on your own infrastructure, with access managed through your organization. Your map, analysis, and supporting files stay together as the project develops.
+## The data model
 
-## Prepare the data behind your decisions
+The catalogue covers the AIXM 5.1 features used to describe aerodromes, airspace, procedures, navaids, routes, and the organisations that own them. Temporality follows the AIXM time-slice model: a correction or an AIRAC amendment adds a slice, and a query asks for the slice in force at one instant.
 
-Bring in geographic files, coordinate tables, and external map services. Inspect attributes, edit features, and style layers to make differences visible. Start with the data you already have and build the map your question calls for.
+[Read the data model]({{< relref "/product/data-model" >}}).
 
-[Explore layers and styling](layers/).
+## The interfaces
 
-## Give your findings context
+A REST API, described with OpenAPI, is how applications create and read features. The same features are available as CZML for a three-dimensional view, and as WFS layers for map clients. Filters include the validity time, so a chart and a table can show the same instant.
 
-A map shows where. A notebook helps explain what matters and why. Combine text with SQL results, tables, maps, and charts, then save revisions and share a preview before publication.
+[See the interfaces]({{< relref "/product/interfaces" >}}).
 
-[See how notebooks connect analysis and explanation](notebook/).
+## The deployment
 
-## Deliver more than a screenshot
+AriaDB runs on PostgreSQL with PostGIS. A deployment can hold more than one state's data, kept apart by tenant. Access is by account and role. The database is delivered on the customer's infrastructure, or operated for the customer.
 
-Design a sheet with map frames, legends, scale bars, and supporting information. Export PDF or GeoPDF, or produce several prepared layouts from a frozen edition of your data and layouts.
-
-[Explore print layouts and production](print/).
-
-## Keep the project together
-
-Organize layers, notebooks, layouts, and supporting files in a workspace. Use organization roles to manage access, and publish a public workspace when it is ready for readers outside your team.
-
-[Understand workspaces and sharing](workspaces/).
-
-## Start with the result you need
-
-- **An analysis to explain:** use a notebook to bring the question, visual evidence, and conclusions into one document.
-- **A map to distribute:** build a layout for a report, presentation, or printed sheet.
-- **A project to publish:** prepare a public workspace page that brings the map and notebook together.
-
-[See completed examples](/en/use-cases/) · [Request access](/en/install/) · [Discuss your use case](/en/contact/).
+[How a deployment works]({{< relref "/product/deployment" >}}) · [Contact us]({{< relref "/contact" >}}).
