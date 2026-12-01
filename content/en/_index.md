@@ -109,8 +109,13 @@ ARIA checks the temporal validity of stored time slices and computes the effecti
 For each resolved state ARIA computes the geometry of the feature, including shapes that depend on other referenced features. The result is available on a map, with time kept in step between the 2D and 3D views.
 
 <figure>
-<img class="screenshot" src="/images/product/airspace-3d.jpg" width="1466" height="1405" alt="Airspace volume drawn on a three-dimensional globe above a time control" loading="lazy">
-<figcaption>An airspace on the 3D globe at a chosen time.</figcaption>
+<img class="screenshot" src="/images/product/airspace-europe.jpg" width="1271" height="668" alt="Airspace volume and dashed boundaries over western Europe on a three-dimensional globe" loading="lazy">
+<figcaption>Airspace volume and boundaries on the 3D globe.</figcaption>
+</figure>
+
+<figure>
+<img class="screenshot" src="/images/product/routes-3d.jpg" width="1271" height="668" alt="Three-dimensional corridors converging on a restricted area, with navigation points around them" loading="lazy">
+<figcaption>Corridors, restricted volumes, and navigation points at one instant.</figcaption>
 </figure>
 
 Spatial and temporal indexing of the AIXM data lets ARIA serve interactive aeronautical maps, in OGC standard formats and in formats suited to dynamic 3D.
@@ -127,7 +132,7 @@ Spatial and temporal indexing of the AIXM data lets ARIA serve interactive aeron
 Applications that maintain data use a REST API described with OpenAPI. Accounts and roles decide who may read or write each tenant.
 
 <figure>
-<img class="screenshot" src="/images/product/aerodrome-map.jpg" width="1400" height="1235" alt="Aerodrome map with runways, taxiways, aprons, and lighting over aerial imagery" loading="lazy">
+<img class="screenshot" src="/images/product/aerodrome-map.jpg" width="1280" height="728" alt="Aerodrome map with runways, taxiways, aprons, and approach lighting over aerial imagery" loading="lazy">
 <figcaption>Aerodrome map with a time bar.</figcaption>
 </figure>
 
@@ -156,6 +161,16 @@ When an import contains features of the AIXM Event extension, ARIA extracts the 
 ## Flights next to the aeronautical data
 
 ARIA also handles flight data in FIXM. Flights are computed from the messages received and sit in the same workspace as the aeronautical features and the Digital NOTAMs.
+
+<figure>
+<img class="screenshot" src="/images/product/flights-airspace.jpg" width="1271" height="650" alt="Labelled flights and their tracks near a coastline, next to red airspace volumes in a three-dimensional view" loading="lazy">
+<figcaption>Flights and airspace volumes in the same 3D view.</figcaption>
+</figure>
+
+<figure>
+<img class="screenshot" src="/images/product/flight-live.jpg" width="1271" height="650" alt="A selected live flight with its route, flight level, and track beside an airspace volume" loading="lazy">
+<figcaption>A selected flight, with departure, destination, and flight level.</figcaption>
+</figure>
 
 </section>
 
