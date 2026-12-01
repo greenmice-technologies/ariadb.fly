@@ -167,7 +167,7 @@ ARIA also handles flight data in FIXM. Flights are computed from the messages re
 
 <ul class="cards">
 <li><strong>On your infrastructure.</strong> The database and its API run on systems your organisation controls, the usual choice when data has to stay inside the ANSP.</li>
-<li><strong>Operated for you.</strong> Greenmice runs the deployment for one or more tenants, each in its own scope.</li>
+<li><strong>Operated for you.</strong> Greenmice Geosolutions runs the deployment for one or more tenants, each in its own scope.</li>
 </ul>
 
 A deployment includes the AIXM database, the REST and CZML API, and the map services. Loading an existing AIXM data set is part of bringing a region online. Third parties can be given metered access when the publisher wants the data to feed other systems, such as an EFB or a U-space service.
@@ -219,32 +219,32 @@ Greenmice Geosolutions develops software to manage aeronautical data and distrib
 <details id="privacy">
 <summary>Privacy Policy</summary>
 
-Greenmice Technologies S.r.l. publishes this website and ARIA. This page covers the website. A deployment of the database is covered by the agreement with the organisation that runs it.
+Greenmice Geosolutions S.r.l. publishes this website and ARIA. This page covers the website. A deployment of the database is covered by the agreement with the organisation that runs it.
 
 #### This website
 
 The pages are static files. The site does not run analytics and does not set advertising cookies.
 
-If you email [info@greenmice.it](mailto:info@greenmice.it), we use your address and the message to answer you. We keep that correspondence for as long as the exchange, and any legal duty that follows from it, requires.
+If you email [geosolutions@greenmice.it](mailto:geosolutions@greenmice.it), we use your address and the message to answer you. We keep that correspondence for as long as the exchange, and any legal duty that follows from it, requires.
 
 #### A deployment
 
-Accounts, aeronautical data, and logs of a deployment stay on the systems of whoever operates it: the customer, or Greenmice Technologies when the service is operated for the customer. The operator of that deployment decides how that data is handled. This website does not receive the contents of a deployment.
+Accounts, aeronautical data, and logs of a deployment stay on the systems of whoever operates it: the customer, or Greenmice Geosolutions when the service is operated for the customer. The operator of that deployment decides how that data is handled. This website does not receive the contents of a deployment.
 
 #### Your rights
 
 Under the GDPR you can ask for access, correction, deletion, restriction, objection, and portability of personal data we hold about you from this website.
 
-For a request about this website, write to [info@greenmice.it](mailto:info@greenmice.it).
+For a request about this website, write to [geosolutions@greenmice.it](mailto:geosolutions@greenmice.it).
 
-Greenmice Technologies S.r.l., Piazzale delle Provincie 8, 00162 Rome, Italy. VAT ID 14580451004.
+Greenmice Geosolutions S.r.l., Piazzale delle Provincie 8, 00162 Rome, Italy. VAT ID 17505441000.
 
 </details>
 
 <details id="terms">
 <summary>Terms of Service</summary>
 
-These terms cover this website. Greenmice Technologies S.r.l. publishes it. The ARIA software is provided under a separate licence agreed with the customer. These terms do not replace that licence.
+These terms cover this website. Greenmice Geosolutions S.r.l. publishes it. The ARIA software is provided under a separate licence agreed with the customer. These terms do not replace that licence.
 
 #### The website
 
@@ -252,13 +252,13 @@ You may read these pages. They describe the product as it is offered. The applic
 
 #### The software
 
-A deployment runs on infrastructure the customer controls, or on infrastructure Greenmice Technologies operates for the customer. The operator of that deployment is responsible for the accounts on it, the aeronautical data stored in it, the backups, and the address it is reached from.
+A deployment runs on infrastructure the customer controls, or on infrastructure Greenmice Geosolutions operates for the customer. The operator of that deployment is responsible for the accounts on it, the aeronautical data stored in it, the backups, and the address it is reached from.
 
 #### Contact
 
-Questions about these terms: [info@greenmice.it](mailto:info@greenmice.it).
+Questions about these terms: [geosolutions@greenmice.it](mailto:geosolutions@greenmice.it).
 
-Greenmice Technologies S.r.l., Piazzale delle Provincie 8, 00162 Rome, Italy. VAT ID 14580451004.
+Greenmice Geosolutions S.r.l., Piazzale delle Provincie 8, 00162 Rome, Italy. VAT ID 17505441000.
 
 </details>
 
@@ -276,7 +276,7 @@ If a deployment of ARIA stores values in a browser, that storage belongs to the 
 <details id="company">
 <summary>Company details</summary>
 
-Greenmice Technologies S.r.l., Piazzale delle Provincie 8, 00162 Rome, Italy. Email [info@greenmice.it](mailto:info@greenmice.it), mobile <a href="tel:+393283615959">+39 328 3615959</a>. VAT ID 14580451004. Share capital EUR 50,000.00 fully paid.
+Greenmice Geosolutions S.r.l., Piazzale delle Provincie 8, 00162 Rome, Italy. Email [geosolutions@greenmice.it](mailto:geosolutions@greenmice.it), mobile <a href="tel:+393283615959">+39 328 3615959</a>. VAT ID 17505441000. Share capital EUR 10,000.00 fully paid.
 
 </details>
 
