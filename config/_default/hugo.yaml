@@ -1,5 +1,5 @@
 baseURL: "https://ariadb.fly/"
-title: "AriaDB"
+title: "ARIA"
 summaryLength: 35
 
 markup:
@@ -29,4 +29,4 @@ languages:
     weight: 1
     contentDir: content/en
     params:
-      description: "AriaDB is the AIXM 5.1 aeronautical information database: one baseline, with each feature valid at a known instant."
+      description: "ARIA manages AIXM aeronautical data and FIXM flight data, with time slices, references, and geometry resolved in one authoritative source."

@@ -1,18 +1,18 @@
-title: "AriaDB"
-description: "AriaDB is the AIXM 5.1 aeronautical information database: one baseline, with each feature valid at a known instant."
-logo: "images/brands/svg/logo-brand.svg"
-logo_dark: "images/brands/svg/logo-white.svg"
+title: "ARIA"
+description: "ARIA manages AIXM aeronautical data and FIXM flight data, with time slices, references, and geometry resolved in one authoritative source."
+logo: "images/brands/aria-logo.svg"
+logo_dark: "images/brands/aria-logo.svg"
 colors:
-  primary: "#0B5D8E"
+  primary: "#0F304F"
   secondary: "#0a0a0a"
   background: "#FFFFFF"
 
 favicons:
-  themeColor: "#FFFFFF"
+  themeColor: "#0F304F"
   backgroundColor: "#FFFFFF"
-  faviconColor: "#0B5D8E"
+  faviconColor: "#0F304F"
 images:
-  - "ariadb-og.png"
+  - "aria-og.png"
 
 contact:
   - "info@greenmice.it"

@@ -5,4 +5,13 @@
   <main class="landing prose mx-auto px-4">
     {{ .Content }}
   </main>
+  <script>
+    // Opens a collapsed panel when a link points to it.
+    function openTarget() {
+      const el = location.hash && document.getElementById(location.hash.slice(1));
+      if (el && el.tagName === "DETAILS") { el.open = true; el.scrollIntoView(); }
+    }
+    addEventListener("hashchange", openTarget);
+    openTarget();
+  </script>
 {{ end }}

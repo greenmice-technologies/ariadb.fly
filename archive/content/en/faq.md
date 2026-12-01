@@ -1,13 +1,13 @@
 ---
 title: "FAQ"
-description: "What AriaDB stores, who it is for, and how a deployment is delivered."
+description: "What ARIA stores, who it is for, and how a deployment is delivered."
 translationKey: faq
 contentStatus: "canonical-en"
 ---
 
-### What is AriaDB?
+### What is ARIA?
 
-AriaDB is a database for aeronautical information. It stores an AIXM 5.1 baseline: features, time slices, geometry, and the relationships between features. Applications for data maintenance, maps, and digital NOTAM use that baseline. [Product overview]({{< relref "/product" >}}).
+ARIA is a database for aeronautical information. It stores an AIXM 5.1 baseline: features, time slices, geometry, and the relationships between features. Applications for data maintenance, maps, and digital NOTAM use that baseline. [Product overview]({{< relref "/product" >}}).
 
 ### Who is it for?
 

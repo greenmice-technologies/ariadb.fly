@@ -1,9 +1,9 @@
 enable: true
 title: 'Aeronautical data, valid at **one instant.**'
-text: 'AriaDB is the system of record for AIXM 5.1. Features, their relationships, and the time each one is valid live in one database. Maps and operational tools read that same baseline.'
+text: 'ARIA imports, manages, and distributes AIXM aeronautical data, and handles FIXM flight data. Time slices, references, and geometry are resolved in one authoritative source.'
 buttons:
   - label: 'Explore the product'
-    link: '/product/'
+    link: '#overview'
   - label: 'Contact us'
-    link: '/contact/'
-image: 'images/brands/svg/logo-brand.svg'
+    link: '#contact'
+image: 'images/brands/aria-payoff.svg'

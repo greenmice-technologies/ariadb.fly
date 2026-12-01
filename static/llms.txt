@@ -1,17 +1,11 @@
-# AriaDB
+# ARIA
 
-AriaDB is the AIXM 5.1 aeronautical information database published by Greenmice Technologies. It stores features, time slices, and geometry as the system of record. REST, CZML, and WFS clients read that same baseline at a validity time.
+ARIA is a platform to ingest, manage, and distribute aeronautical data in AIXM format, published by Greenmice. It imports AIXM 5.0, 5.1, 5.1.1, 5.2 and the Event extension for Digital NOTAM, from files, SWIM connectors, and JMS queues. It also handles FIXM flight data, with flights computed from received messages. It resolves xlink references, checks time slice temporality, computes feature geometry, and serves WMS, WFS, GeoJSON, GeoPackage, and CZML, with a REST API.
 
 The software is licensed. There is no public download. Deployments run on the customer's infrastructure or are operated for the customer.
 
 ## Preferred sources
-- https://ariadb.fly/
 - https://ariadb.fly/en/
-- https://ariadb.fly/en/product/
-- https://ariadb.fly/en/product/data-model/
-- https://ariadb.fly/en/product/interfaces/
-- https://ariadb.fly/en/product/deployment/
-- https://ariadb.fly/en/contact/
 
 ## Machine-readable resources
 - https://ariadb.fly/sitemap.xml

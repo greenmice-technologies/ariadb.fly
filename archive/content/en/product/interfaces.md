@@ -1,12 +1,12 @@
 ---
 title: "Interfaces"
-description: "REST, CZML, and WFS access to the AriaDB baseline, all filtered by the same validity time."
+description: "REST, CZML, and WFS access to the ARIA baseline, all filtered by the same validity time."
 layout: overview
 translationKey: interfaces
 contentStatus: "canonical-en"
 ---
 
-Every client of AriaDB reads the same features. The interface changes the shape of the answer. The validity time is the same question on each of them: which slices are in force at this instant.
+Every client of ARIA reads the same features. The interface changes the shape of the answer. The validity time is the same question on each of them: which slices are in force at this instant.
 
 ## REST API
 

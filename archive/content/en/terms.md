@@ -1,11 +1,11 @@
 ---
 title: "Terms of Service"
-description: "Terms for using the AriaDB website. The software is licensed under a separate agreement."
+description: "Terms for using the ARIA website. The software is licensed under a separate agreement."
 translationKey: terms
 contentStatus: "canonical-en"
 ---
 
-These terms cover this website. Greenmice Technologies S.r.l. publishes it. The AriaDB software is provided under a separate licence agreed with the customer. These terms do not replace that licence.
+These terms cover this website. Greenmice Technologies S.r.l. publishes it. The ARIA software is provided under a separate licence agreed with the customer. These terms do not replace that licence.
 
 ## The website
 

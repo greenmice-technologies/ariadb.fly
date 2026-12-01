@@ -1,12 +1,12 @@
 ---
 title: "Deployment"
-description: "How AriaDB is delivered: on the customer's infrastructure or operated for them, on PostgreSQL and PostGIS."
+description: "How ARIA is delivered: on the customer's infrastructure or operated for them, on PostgreSQL and PostGIS."
 layout: overview
 translationKey: deployment
 contentStatus: "canonical-en"
 ---
 
-Each AriaDB deployment belongs to the organisation that publishes the aeronautical information. That organisation decides where the database runs and who may use it.
+Each ARIA deployment belongs to the organisation that publishes the aeronautical information. That organisation decides where the database runs and who may use it.
 
 ## Where it runs
 

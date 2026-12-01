@@ -5,14 +5,19 @@
 @import './shared/_pagination.css';
 @import './shared/_miscellaneous.css';
 
-/* Brand tokens. Primary matches the mark in assets/images/brands. */
+/* Brand tokens, from the Aria brand guidelines. */
 @theme {
-  --font-sans: "Urbanist", sans-serif;
-  --color-primary: #0B5D8E;
-  --color-foreground: #0a0a0a;
-  --color-muted: #f5f5f5;
-  --color-muted-foreground: #737373;
-  --color-border: #e5e5e5;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --color-primary: #0F304F;
+  --color-accent: #0C62BA;
+  --color-accent-hover: #0A529C;
+  --color-ink-muted: #36547A;
+  --color-mist: #F3F7FA;
+  --color-foreground: #0F304F;
+  --color-muted: #F3F7FA;
+  --color-muted-foreground: #36547A;
+  --color-border: #D5E1EC;
   --radius-md: 6px;
   --radius-lg: 8px;
   --radius-xl: 12px;
@@ -24,14 +29,14 @@
     color-scheme: light;
     font-size: 16px;
     background-color: #fff;
-    color: #0a0a0a;
-    font-family: "Urbanist", sans-serif;
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
   }
 
   body {
     background-color: #fff;
-    color: #0a0a0a;
-    font-family: "Urbanist", sans-serif;
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
     font-size: 1rem;
     line-height: 1.6;
     -webkit-font-smoothing: antialiased;
@@ -45,12 +50,12 @@
     font-weight: 600;
     letter-spacing: -0.025em;
     line-height: 1.25;
-    color: #0a0a0a;
+    color: var(--color-foreground);
   }
 }
 
 body {
-  @apply bg-white text-[#0a0a0a] antialiased;
+  @apply bg-white text-[var(--color-foreground)] antialiased;
 }
 
 .markdown-title strong {
@@ -59,25 +64,24 @@ body {
 }
 
 nav {
-  border-bottom: 1px solid #e5e5e5;
+  top: 0;
+  border-bottom: 1px solid var(--color-border);
   background: #fff;
 }
 
-nav a.flex img + span.uppercase {
-  margin-left: 0.5rem;
+nav a.flex img {
+  height: 3rem;
+  width: auto;
 }
 
-nav span.uppercase {
-  font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: -0.03em;
-  color: #677489;
-  font-size: 1.5rem;
-  line-height: 1;
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
 }
 
 nav ul a {
-  color: #0a0a0a;
+  color: var(--color-foreground);
   font-size: 0.9375rem;
   font-weight: 500;
 }
@@ -87,7 +91,7 @@ nav ul a.bg-primary {
 }
 
 nav ul a:hover {
-  color: #171717;
+  color: var(--color-accent);
 }
 
 a.bg-primary,
@@ -100,22 +104,23 @@ a.border-primary {
 }
 
 a.bg-primary {
-  background-color: #0B5D8E;
+  background-color: var(--color-accent);
+  border-color: var(--color-accent);
 }
 
 a.bg-primary:hover {
-  background-color: #094A71;
+  background-color: var(--color-accent-hover);
 }
 
 a.border-primary {
-  border-color: #e5e5e5;
+  border-color: var(--color-border);
   background: #fff;
-  color: #0a0a0a;
+  color: var(--color-foreground);
 }
 
 a.border-primary:hover {
-  background: #f5f5f5;
-  color: #0a0a0a;
+  background: var(--color-muted);
+  color: var(--color-foreground);
 }
 
 #hero h1 {
@@ -125,7 +130,7 @@ a.border-primary:hover {
 #hero p,
 #features > .container > p,
 #features .text-\[\#545454\] {
-  color: #0a0a0a;
+  color: var(--color-foreground);
   font-size: 1rem;
   line-height: 1.6;
 }
@@ -162,11 +167,18 @@ h1.text-4xl {
 /* Screenshots have white edges: a hairline border, rounded corners and a soft brand-tinted shadow frame them on the white page. */
 #hero img,
 img.screenshot {
-  border: 1px solid #d5dde5;
+  border: 1px solid var(--color-border);
   border-radius: 12px;
   box-shadow:
-    0 1px 2px rgba(10, 10, 10, 0.05),
-    0 18px 40px -16px rgba(11, 93, 142, 0.35);
+    0 1px 2px rgba(15, 48, 79, 0.05),
+    0 18px 40px -16px rgba(15, 48, 79, 0.35);
+}
+
+#hero img.brand-lockup {
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
 }
 
 #hero .size-20,
@@ -174,19 +186,19 @@ img.screenshot {
   width: 2.25rem;
   height: 2.25rem;
   border-radius: 6px;
-  background: #f5f5f5 !important;
-  color: #0B5D8E !important;
+  background: var(--color-muted) !important;
+  color: var(--color-primary) !important;
   font-size: 0.875rem;
 }
 
 #features .text-\[\#868686\],
 #hero .text-\[\#969696\] {
-  color: #737373;
+  color: var(--color-ink-muted);
   font-size: 0.875rem;
 }
 
 #features > .container > p {
-  color: #0a0a0a;
+  color: var(--color-foreground);
   font-size: 1rem;
   line-height: 1.6;
 }
@@ -208,10 +220,10 @@ main h1.markdown-title {
 .prose {
   font-size: 1rem;
   line-height: 1.6;
-  --tw-prose-body: #0a0a0a;
-  --tw-prose-headings: #0a0a0a;
-  --tw-prose-links: #094A71;
-  --tw-prose-bold: #0a0a0a;
+  --tw-prose-body: var(--color-foreground);
+  --tw-prose-headings: var(--color-foreground);
+  --tw-prose-links: var(--color-accent);
+  --tw-prose-bold: var(--color-foreground);
 }
 
 .prose :where(h1, h2, h3, h4) {
@@ -220,8 +232,8 @@ main h1.markdown-title {
 }
 
 footer {
-  border-top: 1px solid #e5e5e5;
-  color: #737373;
+  border-top: 1px solid var(--color-border);
+  color: var(--color-ink-muted);
   font-size: 0.875rem;
   line-height: 1.5;
 }
@@ -231,21 +243,46 @@ footer h1 {
   font-weight: 600;
   letter-spacing: 0;
   text-transform: none;
-  color: #0a0a0a;
+  color: var(--color-foreground);
 }
 
 /* Home and long-form pages. */
 .landing { max-width: 860px; padding-top: 2rem; padding-bottom: 5rem; }
-.landing h2 { margin-top: 4rem; padding-top: 2rem; border-top: 1px solid #e5e5e5; font-size: clamp(1.5rem, 3vw, 2rem); }
+.landing h2 { margin-top: 4rem; padding-top: 2rem; border-top: 1px solid var(--color-border); font-size: clamp(1.5rem, 3vw, 2rem); }
 .landing h3 { font-size: 1.125rem; margin-top: 1.75rem; }
-.landing h2[id] { scroll-margin-top: 7rem; }
+.landing h2[id], .landing section[id], .landing details[id] { scroll-margin-top: 7rem; }
 .landing a { text-underline-offset: 3px; }
 
-.landing .chapter { margin-top: 4rem; padding-top: 2rem; border-top: 1px solid #e5e5e5; }
+.landing .chapter { margin-top: 4rem; padding-top: 2rem; border-top: 1px solid var(--color-border); }
 .landing .chapter h2, .landing .why h2 { margin-top: .25rem; padding-top: 0; border-top: 0; }
-.landing .kicker { margin: 0; font-size: .75rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #0B5D8E; }
-.landing .why { margin-top: 4rem; padding: 2rem; border-radius: 12px; background: #eef4f8; }
+.landing .kicker { margin: 0; font-size: .75rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--color-accent); }
+.landing .why { margin-top: 4rem; padding: 2rem; border-radius: 12px; background: var(--color-mist); }
 .landing .why ul { list-style: none; padding: 0; margin: 1.25rem 0 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
-.landing .why li { margin: 0; padding: 1rem; background: #fff; border-radius: 10px; border: 1px solid #d5dde5; }
+.landing .why li { margin: 0; padding: 1rem; background: #fff; border-radius: 10px; border: 1px solid var(--color-border); }
 
 :not(pre) > code { overflow-wrap: anywhere; }
+
+.prose :where(code, pre) { font-family: var(--font-mono); }
+
+/* Time slices: four validity rows, the brand pattern. */
+.time-slices { display: grid; gap: 18px; max-width: 828px; margin: 1rem auto 0; }
+.time-slices div { display: flex; gap: 6px; }
+.time-slices i { height: 4px; background: var(--color-accent); opacity: .45; }
+
+/* Single page. */
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.landing figure { margin: 2rem 0; }
+.landing figure img { width: 100%; height: auto; margin: 0; }
+.landing figcaption { color: var(--color-ink-muted); font-size: .875rem; }
+.landing .cards { list-style: none; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.landing .cards li { margin: 0; padding: 1rem; border: 1px solid var(--color-border); border-radius: 10px; }
+.landing .cards strong { display: block; }
+.landing .flow { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .75rem; counter-reset: step; }
+.landing .flow li { flex: 1 1 9rem; margin: 0; padding: .75rem 0 0; border-top: 4px solid var(--color-accent); font-family: var(--font-mono); font-size: .875rem; counter-increment: step; }
+.landing .flow li::before { content: counter(step); display: block; color: var(--color-accent); }
+.landing table td:last-child { vertical-align: top; }
+.landing summary { cursor: pointer; font-weight: 600; padding: .75rem 0; }
+.landing details { border-bottom: 1px solid var(--color-border); }
+.landing .legal { font-size: .9375rem; }

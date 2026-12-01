@@ -1,6 +1,6 @@
 ---
 title: "Contact"
-description: "Talk to Greenmice Technologies about an AriaDB deployment for your AIS."
+description: "Talk to Greenmice Technologies about an ARIA deployment for your AIS."
 translationKey: contact
 contentStatus: "canonical-en"
 ---
@@ -10,7 +10,7 @@ contentStatus: "canonical-en"
 Write to [info@greenmice.it](mailto:info@greenmice.it). A useful first message says:
 
 - the state or region the data covers
-- whether you want AriaDB on your own infrastructure or operated for you
+- whether you want ARIA on your own infrastructure or operated for you
 - which part of the work you want to start with: the baseline, map services, or digital NOTAM against that baseline
 
 If you are still placing the product, start with the [product overview]({{< relref "/product" >}}).

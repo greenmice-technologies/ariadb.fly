@@ -1,12 +1,12 @@
 ---
 title: "Product"
-description: "AriaDB is the AIXM 5.1 system of record for aeronautical information: features, time slices, and the services that read them."
+description: "ARIA is the AIXM 5.1 system of record for aeronautical information: features, time slices, and the services that read them."
 layout: overview
 translationKey: product
 contentStatus: "canonical-en"
 ---
 
-AriaDB holds the aeronautical baseline an ANSP or a national AIS provider works from. The database is built on AIXM 5.1. Each feature has a life in time, geometry is stored with the feature, and the relationships between features are part of the record.
+ARIA holds the aeronautical baseline an ANSP or a national AIS provider works from. The database is built on AIXM 5.1. Each feature has a life in time, geometry is stored with the feature, and the relationships between features are part of the record.
 
 Applications sit on that baseline. Data maintenance writes time slices. Map services publish the features that are valid at a chosen instant. A digital NOTAM refers to the features it changes.
 
@@ -24,6 +24,6 @@ A REST API, described with OpenAPI, is how applications create and read features
 
 ## The deployment
 
-AriaDB runs on PostgreSQL with PostGIS. A deployment can hold more than one state's data, kept apart by tenant. Access is by account and role. The database is delivered on the customer's infrastructure, or operated for the customer.
+ARIA runs on PostgreSQL with PostGIS. A deployment can hold more than one state's data, kept apart by tenant. Access is by account and role. The database is delivered on the customer's infrastructure, or operated for the customer.
 
 [How a deployment works]({{< relref "/product/deployment" >}}) · [Contact us]({{< relref "/contact" >}}).

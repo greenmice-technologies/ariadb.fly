@@ -1,11 +1,11 @@
 ---
 title: "Privacy Policy"
-description: "How Greenmice Technologies handles personal data sent to this website, and where data in an AriaDB deployment stays."
+description: "How Greenmice Technologies handles personal data sent to this website, and where data in an ARIA deployment stays."
 translationKey: privacy
 contentStatus: "canonical-en"
 ---
 
-Greenmice Technologies S.r.l. publishes this website and AriaDB. This page covers the website. A deployment of the database is covered by the agreement with the organisation that runs it.
+Greenmice Technologies S.r.l. publishes this website and ARIA. This page covers the website. A deployment of the database is covered by the agreement with the organisation that runs it.
 
 ## This website
 

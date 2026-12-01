@@ -1,5 +1,5 @@
 [
-  {{- $pages := where site.RegularPages "Params.build.list" "ne" "never" -}}
+  {{- $pages := slice site.Home -}}
   {{- range $index, $page := $pages -}}
     {{- if $index }},{{ end -}}
     {{- $content := $page.Plain | htmlUnescape | replaceRE "\\s+" " " | strings.TrimSpace -}}

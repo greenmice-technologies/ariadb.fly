@@ -1,10 +1,4 @@
 <section id="hero" class="hero relative py-8 xl:py-16 overflow-hidden">
-  <div class="text-primary absolute right-0 translate-x-[90%] top-1/2 -translate-y-1/2 -z-10">
-    {{ partial "utilities/svg" (dict "src" "images/hero/bg-blob-1.svg") }}
-  </div>
-  <div class="text-[#08D3BB] absolute left-0 -translate-x-[90%] bottom-0 -z-10">
-    {{ partial "utilities/svg" (dict "src" "images/hero/bg-blob-2.svg") }}
-  </div>
   <div class="container mx-auto px-4">
     <div class="grid xl:grid-cols-2 gap-8 mb-8">
       <div class="flex flex-col justify-center gap-4">
@@ -12,7 +6,7 @@
           <h1 class="markdown-title text-center xl:text-start text-4xl xl:text-5xl font-semibold xl:leading-normal">{{ . | markdownify }}</h1>
         {{ end }}
         {{ with .text }}
-          <p class="xl:leading-loose text-center xl:text-start text-[#5C5C5C]">{{ . }}</p>
+          <p class="xl:leading-loose text-center xl:text-start text-ink-muted">{{ . }}</p>
         {{ end }}
         {{ if .buttons }}
           <div class="flex items-center flex-col xl:flex-row gap-4 mt-8">
@@ -29,9 +23,15 @@
       </div>
       <div class="flex flex-col justify-center items-center">
         {{ with .image }}
-          {{ partial "utilities/image" (dict "src" . "class" "w-full max-w-xs h-auto object-contain" "alt" "AriaDB") }}
+          {{ partial "utilities/image" (dict "src" . "class" "brand-lockup w-full max-w-lg h-auto object-contain" "alt" "ARIA, the aeronautical digital twin") }}
         {{ end }}
       </div>
+    </div>
+    <div class="time-slices" aria-hidden="true">
+      <div><i style="flex: 46"></i><i style="flex: 54"></i></div>
+      <div><i style="flex: 22"></i><i style="flex: 49"></i><i style="flex: 29"></i></div>
+      <div><i style="flex: 63"></i><i style="flex: 37"></i></div>
+      <div><i style="flex: 34"></i><i style="flex: 66"></i></div>
     </div>
   </div>
 </section>

@@ -1,42 +1,48 @@
 main:
-  - name: Product
-    pageRef: /product
+  - name: Overview
+    url: "/en/#overview"
     weight: 10
+  - name: Import
+    url: "/en/#import"
+    weight: 20
+  - name: Time
+    url: "/en/#time"
+    weight: 30
+  - name: Maps
+    url: "/en/#maps"
+    weight: 40
+  - name: Digital NOTAM
+    url: "/en/#notam"
+    weight: 50
+  - name: FIXM
+    url: "/en/#fixm"
+    weight: 55
+  - name: Deployment
+    url: "/en/#deployment"
+    weight: 60
 buttons:
   - name: Contact
-    pageRef: /contact
+    url: "/en/#contact"
     weight: 10
 footer:
-  - name: Home
-    pageRef: /
+  - name: Overview
+    url: "/en/#overview"
     weight: 10
-  - name: Product
-    pageRef: /product
-    weight: 20
-  - name: Data model
-    pageRef: /product/data-model
-    weight: 30
-  - name: Interfaces
-    pageRef: /product/interfaces
-    weight: 40
-  - name: Deployment
-    pageRef: /product/deployment
-    weight: 50
-  - name: About
-    pageRef: /about
-    weight: 60
   - name: FAQ
-    pageRef: /faq
-    weight: 70
+    url: "/en/#faq"
+    weight: 20
   - name: Contact
-    pageRef: /contact
-    weight: 80
+    url: "/en/#contact"
+    weight: 30
   - name: Privacy
-    pageRef: /privacy
-    weight: 90
+    url: "/en/#privacy"
+    weight: 40
   - name: Terms
-    pageRef: /terms
-    weight: 100
+    url: "/en/#terms"
+    weight: 50
   - name: Cookies
-    pageRef: /cookies
-    weight: 110
+    url: "/en/#cookies"
+    weight: 60
+  - name: Company
+    url: "/en/#company"
+    weight: 70

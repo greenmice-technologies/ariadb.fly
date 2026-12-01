@@ -1,12 +1,12 @@
 ---
 title: "Data model"
-description: "How AriaDB stores AIXM 5.1 features, time slices, geometry, and tenants."
+description: "How ARIA stores AIXM 5.1 features, time slices, geometry, and tenants."
 layout: overview
 translationKey: data-model
 contentStatus: "canonical-en"
 ---
 
-AriaDB stores aeronautical information as AIXM 5.1. The exchange model is the schema of the database: feature types, properties, and associations are tables and relations, and geometry is a PostGIS column on the feature.
+ARIA stores aeronautical information as AIXM 5.1. The exchange model is the schema of the database: feature types, properties, and associations are tables and relations, and geometry is a PostGIS column on the feature.
 
 ## Features
 
